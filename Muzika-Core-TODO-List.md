@@ -2,7 +2,6 @@
  - [ ] Support ontology protocol
  - [ ] Make a same interface for ethereum and ontology network
  - [ ] Support MainNet / TestNet
- - [ ] 
 
 ### Ontology
  - [ ] Create private key and accounts
